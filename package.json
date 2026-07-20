@@ -1,0 +1,15 @@
+{
+  "name": "geonix-proxy-landing",
+  "version": "1.0.0",
+  "description": "IDNPROXY proxy landing page rendered from typed data with TypeScript",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npx --yes serve .",
+    "start": "npm run build && npm run serve"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
