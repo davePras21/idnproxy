@@ -52,7 +52,7 @@ const services: string[] = [
 ];
 
 /** Manual-order contact shown when the checkout feature is under maintenance. */
-const ORDER_CONTACT = { name: "Fendi", tel: "+628973909444", wa: "628973909444", phoneDisplay: "0897 3909 444" };
+const ORDER_CONTACT = { name: "Syifa", tel: "+628984823767", wa: "628984823767", phoneDisplay: "0898-4823-767" };
 
 const payments: string[] = ["Transfer"];
 
@@ -252,7 +252,7 @@ function orderModal(): { node: HTMLElement; open: (qty: number) => void } {
        </div>
        <p class="log-assign">Your dedicated account representative</p>
        <div class="contact-card">
-         <div class="contact-avatar">F</div>
+         <div class="contact-avatar">S</div>
          <div class="contact-info">
            <b>${ORDER_CONTACT.name}</b>
            <span class="contact-role">Sales Representative</span>
@@ -402,11 +402,11 @@ function buySection(): HTMLElement {
 
 // Sales contact details.
 const SALES = {
-  name: "Rohmat Effendi",
+  name: "Syifa",
   role: "Sales Representative",
-  phoneDisplay: "0897 3909 444",
-  tel: "+628973909444", // 0897… → +62 897…
-  wa: "628973909444",
+  phoneDisplay: "0898-4823-767",
+  tel: "+628984823767", // 0898… → +62 898…
+  wa: "628984823767",
 };
 
 /** Professional "Sales Department" contact modal. Returns the node + an open() fn. */
@@ -426,7 +426,7 @@ function salesModal(): { node: HTMLElement; open: () => void } {
     ),
     div(
       "contact-card",
-      div("contact-avatar", "RE"),
+      div("contact-avatar", "S"),
       div(
         "contact-info",
         el("b", {}, SALES.name),
